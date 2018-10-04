@@ -1,1 +1,1 @@
-![](https://github.com/moevm/nosql2018-book_complexity/blob/master/lyout/Maket.pdf)
+![](https://github.com/moevm/nosql2018-book_complexity/blob/master/lyout/Maket.jpg)
